@@ -1,4 +1,4 @@
-# Expense Tracker — DevSecOps Hands-on Lab
+# Expense Tracker — DevSecOps Hands-on Lab 
 
 **Stack:** React/Vite + Nginx, Node.js/Express, MongoDB, Docker Compose, GitHub Actions, Trivy, Docker Hub, AWS EC2.
 
@@ -19,6 +19,7 @@ Students will build a pipeline that runs **lint + tests**, performs **Trivy Crit
 - EC2 outbound internet access for Docker Hub pulls.
 
 ## 2 — Test locally before GitHub
+hello
 
 From the project root:
 
